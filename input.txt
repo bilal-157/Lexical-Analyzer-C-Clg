@@ -1,0 +1,31 @@
+#include <iostream>
+using namespace std;
+
+// This is a comment
+/* Multi-line
+   comment */
+
+int main() {
+    int x = 42;                 // Regular integer
+    int hex = 0x2A;            // Hexadecimal
+    int bin = 0b101010;        // Binary (C++14)
+    int oct = 052;             // Octal
+    
+    float f = 3.14159;         // Floating point
+    double d = 2.5e-3;         // Scientific notation
+    
+    string s = "Hello, World!";   // String literal
+    char c = 'A';                 // Character literal
+    
+    if (x == 42 && f > 3.0) {
+        x += 10;
+        cout << "Result: " << x << endl;
+    }
+    int 5hhd= 4;
+    float ghjg=56;
+    char 7najam=6;
+ 
+
+ 
+    return 0;
+}
